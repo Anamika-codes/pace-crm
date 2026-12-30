@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pace CRM · Sales workspace</title>
+    <meta
+      name="description"
+      content="Try a freelance sales pipeline. Manage sample deals, prioritise follow-ups and track wins in this interactive CRM by Anamika Mukherjee."
+    />
+    <link rel="icon" href="assets/pace.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <aside>
+      <div class="brand">
+        <img width="36" height="36" alt="" src="assets/pace.svg" />Pace
+        <small>CRM</small>
+      </div>
+      <nav aria-label="Workspace"></nav>
+      <div class="demo">
+        <b>Demo workspace</b>
+        <p>Fictional deals. Changes stay in this browser.</p>
+        <button id="reset">Reset demo</button>
+      </div>
+      <a class="author" href="https://anamika-mukherjee.vercel.app/"
+        ><strong>AM</strong
+        ><span>Anamika<br /><small>View portfolio ↗</small></span></a
+      >
+    </aside>
+    <main>
+      <header>
+        <div id="crumb"></div>
+        <label id="search"
+          ><input
+            type="search"
+            placeholder="Search deals, contacts…"
+            aria-label="Search deals or contacts"
+            maxlength="100"
+        /></label>
+      </header>
+      <div class="content">
+        <div class="heading">
+          <h1>Sales pipeline</h1>
+          <button class="primary" id="new">New deal</button>
+        </div>
+        <div id="metrics"></div>
+        <div id="bar"></div>
+        <section id="results" aria-label="Deals"></section>
+        <footer>
+          Interactive demo by
+          <a href="https://anamika-mukherjee.vercel.app/"
+            >Anamika Mukherjee ↗</a
+          >
+          · Use sample data only <button id="mobileReset">Reset demo</button>
+        </footer>
+      </div>
+    </main>
+    <dialog aria-labelledby="dialogTitle"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
